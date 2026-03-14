@@ -1,0 +1,7 @@
+C:\Users\COMPUTER\source\repos\JurnalModul4_103082400035\JurnalModul4_103082400035\bin\Debug\JurnalModul4_103082400035.exe.config
+C:\Users\COMPUTER\source\repos\JurnalModul4_103082400035\JurnalModul4_103082400035\bin\Debug\JurnalModul4_103082400035.exe
+C:\Users\COMPUTER\source\repos\JurnalModul4_103082400035\JurnalModul4_103082400035\bin\Debug\JurnalModul4_103082400035.pdb
+C:\Users\COMPUTER\source\repos\JurnalModul4_103082400035\JurnalModul4_103082400035\obj\Debug\JurnalModul4_103082400035.csproj.AssemblyReference.cache
+C:\Users\COMPUTER\source\repos\JurnalModul4_103082400035\JurnalModul4_103082400035\obj\Debug\JurnalModul4_103082400035.csproj.CoreCompileInputs.cache
+C:\Users\COMPUTER\source\repos\JurnalModul4_103082400035\JurnalModul4_103082400035\obj\Debug\JurnalModul4_103082400035.exe
+C:\Users\COMPUTER\source\repos\JurnalModul4_103082400035\JurnalModul4_103082400035\obj\Debug\JurnalModul4_103082400035.pdb
